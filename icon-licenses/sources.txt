@@ -1,0 +1,8 @@
+WhatsApp, Telegram and VK pictograms: Simple Icons (CC0 artwork collection).
+https://github.com/simple-icons/simple-icons
+
+MAX pictogram: MAX Brandbook. The supplied monochrome sign contour is used with currentColor.
+https://go.max.ru/brandbook
+https://st.max.ru/brandbook/max-dark.zip
+
+Names and marks belong to their respective owners.
